@@ -1,0 +1,20 @@
+
+# Dataset files (keep local, don't upload)
+data/*.json
+data/*.json.gz
+data/*.csv
+data/*.pkl
+
+# Processed data
+*.pkl
+*.parquet
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
